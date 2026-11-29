@@ -1,0 +1,26 @@
+name: refresh data
+on:
+  schedule:
+    - cron: "0 6 * * 1"   # every Monday, 06:00 UTC
+  workflow_dispatch:        # adds a "Run workflow" button for manual refreshes
+permissions:
+  contents: write
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.13"
+      - run: pip install -e .
+      - run: python magnets/contract-winners/build.py
+      - run: python -m magnetkit build-all
+      - name: Commit if the data changed
+        run: |
+          if git diff --quiet; then echo "No changes this week"; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add magnets/contract-winners/data.json docs
+          git commit -m "Refresh contract-winners data ($(date -u +%Y-%m-%d))"
+          git push
