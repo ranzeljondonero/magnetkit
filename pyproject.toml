@@ -1,0 +1,29 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "magnetkit"
+version = "1.0.0"
+description = "Write the content, get an interactive lead magnet: tabs, checklists, calculators, filterable tables and personalised links."
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "Ranzel Jondonero" }]
+dependencies = ["pyyaml>=6"]
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+
+[project.scripts]
+magnetkit = "magnetkit.__main__:main"
+
+[project.urls]
+Homepage = "https://github.com/ranzeljondonero/magnetkit"
+Demos = "https://ranzeljondonero.github.io/magnetkit/"
+
+[tool.setuptools]
+packages = ["magnetkit"]
+
+[tool.setuptools.package-data]
+magnetkit = ["theme.css", "runtime.js"]

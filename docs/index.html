@@ -1,0 +1,268 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MagnetKit demos</title>
+<meta name="description" content="Interactive single-file lead magnets built with MagnetKit.">
+<meta property="og:title" content="MagnetKit demos">
+<meta property="og:description" content="Interactive single-file lead magnets built with MagnetKit.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&amp;display=swap">
+<style>/* MagnetKit default theme. Every colour is a token: change them in the magnet's `theme:` block. */
+:root {
+  --bg: #f7f6f2; --surface: #ffffff; --surface-2: #efede6;
+  --ink: #1d2320; --body: #39413d; --muted: #66706b;
+  --rule: rgba(29, 35, 32, .12); --rule-2: rgba(29, 35, 32, .22);
+  --accent: #2f6f5e; --accent-ink: #ffffff; --accent-text: #245a4c; --accent-soft: rgba(47, 111, 94, .10);
+  --accent-light: #7cc4ae; --warn: #9a5b2e;
+  --font: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --maxw: 940px; --radius: 12px;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #121514; --surface: #1a1e1c; --surface-2: #222725;
+    --ink: #eef1ef; --body: #c9d0cc; --muted: #94a09a;
+    --rule: rgba(238, 241, 239, .12); --rule-2: rgba(238, 241, 239, .22);
+    --accent-text: var(--accent-light); --accent-soft: rgba(255, 255, 255, .06);
+  }
+}
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--bg); color: var(--body); font: 16px/1.6 var(--font); -webkit-font-smoothing: antialiased; }
+a { color: var(--accent-text); }
+.wrap { max-width: var(--maxw); margin: 0 auto; padding: 0 20px; }
+h1, h2, h3 { color: var(--ink); line-height: 1.2; margin: 0 0 .5em; letter-spacing: -.01em; }
+h1 { font-size: clamp(30px, 5vw, 46px); font-weight: 800; }
+h2 { font-size: clamp(22px, 3vw, 28px); font-weight: 750; }
+h3 { font-size: 18px; font-weight: 700; }
+p { margin: 0 0 1em; }
+.eyebrow { font-size: 12px; font-weight: 650; letter-spacing: .18em; text-transform: uppercase; color: var(--accent-text); margin-bottom: 10px; }
+
+/* nav + hero */
+.navbar { border-bottom: 1px solid var(--rule); background: var(--surface); }
+.navbar .wrap { display: flex; align-items: center; justify-content: space-between; height: 60px; gap: 12px; }
+.brand { display: flex; align-items: center; gap: 10px; font-weight: 750; color: var(--ink); letter-spacing: .02em; white-space: nowrap; min-width: 0; overflow: hidden; text-overflow: ellipsis; }
+.brand .mark { width: 26px; height: 26px; border-radius: 7px; background: var(--accent); display: inline-block; }
+.nav-cta { white-space: nowrap; flex: none; font-size: 14px; font-weight: 650; text-decoration: none; padding: 8px 14px; border-radius: 999px; border: 1px solid var(--accent); }
+.hero { padding: 56px 0 28px; }
+.hero .sub { font-size: 19px; max-width: 680px; color: var(--body); }
+.position { border-left: 3px solid var(--accent); padding: 4px 0 4px 16px; font-size: 18px; color: var(--ink); max-width: 680px; margin: 22px 0 0; }
+.meta { font-size: 13px; color: var(--muted); margin-top: 18px; }
+
+/* tabs */
+.tabbar { position: sticky; top: 0; z-index: 5; background: var(--bg); border-bottom: 1px solid var(--rule); }
+.tabbar .wrap { display: flex; gap: 4px; overflow-x: auto; scrollbar-width: none; }
+.tabbar .wrap::-webkit-scrollbar { display: none; }
+.tab-btn { appearance: none; background: none; border: 0; border-bottom: 2px solid transparent; padding: 14px 12px; font: inherit; font-size: 15px; font-weight: 600; color: var(--muted); cursor: pointer; white-space: nowrap; }
+.tab-btn[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--accent); }
+.tab-btn:focus-visible { outline: 2px solid var(--accent); outline-offset: -2px; }
+.tab-panel { padding: 36px 0 56px; }
+.tab-panel[hidden] { display: none; }
+.block { margin-bottom: 40px; }
+
+/* cards */
+.grid { display: grid; gap: 14px; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); }
+.card { background: var(--surface); border: 1px solid var(--rule); border-radius: var(--radius); padding: 20px; }
+.card h3 { margin-bottom: 6px; }
+.card p { margin: 0; font-size: 15px; }
+.card .icon { width: 36px; height: 36px; border-radius: 9px; background: var(--accent-soft); color: var(--accent-text); display: grid; place-items: center; margin-bottom: 12px; }
+.card .icon svg { width: 20px; height: 20px; }
+.stat .num { font-size: 34px; font-weight: 800; color: var(--ink); line-height: 1.1; font-variant-numeric: tabular-nums; }
+.stat .label { font-size: 14px; color: var(--muted); margin-top: 4px; }
+.stat .note { font-size: 12px; color: var(--muted); margin-top: 8px; }
+
+/* checklist */
+.progress-head { display: flex; justify-content: space-between; font-size: 14px; color: var(--muted); margin-bottom: 8px; }
+.progress-track { height: 8px; background: var(--surface-2); border-radius: 999px; overflow: hidden; margin-bottom: 18px; }
+.progress-fill { height: 100%; width: 0; background: var(--accent); transition: width .25s ease; }
+.check-group h3 { margin-top: 22px; }
+.check { display: flex; gap: 12px; align-items: flex-start; padding: 12px 14px; background: var(--surface); border: 1px solid var(--rule); border-radius: 10px; margin-bottom: 8px; cursor: pointer; }
+.check input { width: 18px; height: 18px; margin: 3px 0 0; accent-color: var(--accent); flex: none; }
+.check .why { display: block; font-size: 14px; color: var(--muted); }
+.check:has(input:checked) { border-color: var(--accent); }
+
+/* table */
+.filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 12px; align-items: center; }
+.filter-btn { appearance: none; font: inherit; font-size: 14px; padding: 6px 12px; border-radius: 999px; border: 1px solid var(--rule-2); background: var(--surface); color: var(--body); cursor: pointer; }
+.filter-btn[aria-pressed="true"] { background: var(--accent); color: var(--accent-ink); border-color: var(--accent); }
+.search { font: inherit; font-size: 15px; padding: 8px 12px; border-radius: 8px; border: 1px solid var(--rule-2); background: var(--surface); color: var(--ink); min-width: 0; flex: 1 1 200px; }
+.table-wrap { overflow-x: auto; border: 1px solid var(--rule); border-radius: var(--radius); background: var(--surface); }
+table { width: 100%; border-collapse: collapse; font-size: 15px; }
+th, td { text-align: left; padding: 10px 14px; border-bottom: 1px solid var(--rule); vertical-align: top; }
+th { font-size: 12px; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); font-weight: 650; background: var(--surface-2); }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; }
+tbody tr:last-child td { border-bottom: 0; }
+.table-count { font-size: 13px; color: var(--muted); margin-top: 8px; }
+
+/* calculator */
+.calc { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); }
+.calc label { display: block; font-size: 14px; font-weight: 600; color: var(--ink); margin-bottom: 6px; }
+.calc input { width: 100%; font: inherit; padding: 10px 12px; border-radius: 8px; border: 1px solid var(--rule-2); background: var(--surface); color: var(--ink); }
+.calc .hint { font-size: 13px; color: var(--muted); margin-top: 4px; }
+.calc-out { display: grid; gap: 10px; }
+.calc-out .card { padding: 14px 18px; }
+.calc-out .num { font-size: 28px; }
+
+/* steps, faq, templates, callouts */
+.steps { counter-reset: s; list-style: none; padding: 0; margin: 0; }
+.steps li { position: relative; padding: 0 0 18px 48px; }
+.steps li::before { counter-increment: s; content: counter(s); position: absolute; left: 0; top: 0; width: 32px; height: 32px; border-radius: 50%; background: var(--accent-soft); color: var(--accent-text); font-weight: 750; display: grid; place-items: center; }
+details { background: var(--surface); border: 1px solid var(--rule); border-radius: 10px; padding: 14px 16px; margin-bottom: 8px; }
+summary { cursor: pointer; font-weight: 650; color: var(--ink); }
+details p { margin: 10px 0 0; }
+.template { position: relative; background: var(--surface); border: 1px solid var(--rule); border-radius: var(--radius); padding: 18px 18px 14px; margin-bottom: 12px; }
+.template pre { white-space: pre-wrap; font: inherit; margin: 0; color: var(--ink); }
+.copy-btn { position: absolute; top: 12px; right: 12px; font: inherit; font-size: 13px; padding: 4px 10px; border-radius: 6px; border: 1px solid var(--rule-2); background: var(--surface-2); color: var(--body); cursor: pointer; }
+.callout { border-left: 3px solid var(--accent); background: var(--accent-soft); padding: 14px 18px; border-radius: 0 10px 10px 0; color: var(--ink); }
+.callout.warn { border-left-color: var(--warn); }
+
+/* cta + footer */
+.cta-block { background: var(--ink); color: var(--bg); border-radius: 16px; padding: 32px; margin: 8px 0 48px; }
+.cta-block h2 { color: var(--bg); }
+.cta-block p { color: var(--bg); opacity: .8; }
+.cta-btn { display: inline-block; margin-top: 8px; padding: 12px 20px; border-radius: 999px; background: var(--accent); color: var(--accent-ink); font-weight: 700; text-decoration: none; }
+.lm-footer { border-top: 1px solid var(--rule); padding: 24px 0 40px; font-size: 13px; color: var(--muted); }
+.lm-footer a { color: var(--muted); }
+.source-note { font-size: 13px; color: var(--muted); }
+@media (max-width: 560px) { .hero { padding-top: 36px; } .nav-cta { font-size: 13px; padding: 6px 10px; } .brand .mark { width: 22px; height: 22px; } .cta-block { padding: 24px; } th, td { padding: 8px 10px; } }
+@media print { .tabbar, .copy-btn, .filters { display: none; } .tab-panel[hidden] { display: block; } }
+</style>
+</head>
+<body>
+<header class="navbar"><div class="wrap"><span class="brand"><span class="mark" aria-hidden="true"></span>MagnetKit</span><a class="nav-cta" href="https://github.com/ranzeljondonero/magnetkit">Source on GitHub</a></div></header>
+<section class="hero"><div class="wrap">
+<div class="eyebrow">Live demos</div>
+<h1>Lead magnets people actually open</h1>
+<p class="sub">Each one is a single HTML file built from one YAML file. Try the tabs, the checklist and the calculator, then add <strong>?firm=YourCompany</strong> to any link to see the personalisation.</p>
+
+
+</div></section>
+
+<main><div class="tab-panel" role="tabpanel" id="panel-demos" aria-labelledby="tab-demos" hidden><div class="wrap"><section class="block"><div class="grid"><a class="card" href="cold-email-readiness/" style="text-decoration:none"><div class="eyebrow">For your team, before the next send</div><h3>Cold Email Readiness: the pre-send check</h3><p>A 25-point check, a reply-to-meetings calculator and first-line templates tiered by how much you know about each prospect.</p></a><a class="card" href="contract-winners/" style="text-decoration:none"><div class="eyebrow">For suppliers and subcontractors</div><h3>Who&#x27;s winning federal work near you</h3><p>Every 1M+ federal contract won by a US small business in the last 90 days, by state and by trade, with how to use it in outreach.</p></a></div></section></div></div></main>
+<footer class="lm-footer"><div class="wrap"><p>Built with <a href="https://github.com/ranzeljondonero/magnetkit" target="_blank" rel="noopener">MagnetKit</a>.</p></div></footer>
+<script>/* MagnetKit runtime: tabs, personalised links, checklist, table filters, calculators, copy buttons. No dependencies. */
+(function () {
+  var params = new URLSearchParams(location.search);
+  var store = {
+    get: function (k) { try { return localStorage.getItem(k); } catch (e) { return null; } },
+    set: function (k, v) { try { localStorage.setItem(k, v); } catch (e) { /* private mode: progress just isn't saved */ } }
+  };
+
+  // Personalised links: ?firm=Acme&area=Leeds fills every {{firm|fallback}} token. textContent only, never HTML.
+  document.querySelectorAll("[data-p]").forEach(function (el) {
+    var v = (params.get(el.dataset.p) || "").trim().slice(0, 80);
+    if (v) el.textContent = v;
+  });
+
+  // Tabs (keyboard: left/right arrows), remembered in the URL hash so links can open a tab.
+  var btns = Array.prototype.slice.call(document.querySelectorAll(".tab-btn"));
+  function openTab(id, focus) {
+    btns.forEach(function (b) {
+      var on = b.dataset.tab === id;
+      b.setAttribute("aria-selected", on ? "true" : "false");
+      b.tabIndex = on ? 0 : -1;
+      document.getElementById("panel-" + b.dataset.tab).hidden = !on;
+      if (on && focus) b.focus();
+    });
+  }
+  btns.forEach(function (b, i) {
+    b.addEventListener("click", function () {
+      openTab(b.dataset.tab);
+      history.replaceState(null, "", location.pathname + location.search + "#" + b.dataset.tab);
+    });
+    b.addEventListener("keydown", function (e) {
+      var j = e.key === "ArrowRight" ? i + 1 : e.key === "ArrowLeft" ? i - 1 : null;
+      if (j === null) return;
+      e.preventDefault();
+      var n = btns[(j + btns.length) % btns.length];
+      openTab(n.dataset.tab, true);
+    });
+  });
+  var start = location.hash.slice(1);
+  if (btns.length) openTab(btns.some(function (b) { return b.dataset.tab === start; }) ? start : btns[0].dataset.tab);
+
+  // Checklists: progress bar, saved per page in this browser only.
+  document.querySelectorAll("[data-checklist]").forEach(function (box) {
+    var key = "mk:" + location.pathname + ":" + box.dataset.checklist;
+    var inputs = box.querySelectorAll("input[type=checkbox]");
+    var saved = (store.get(key) || "").split(",");
+    function update() {
+      var done = 0, ids = [];
+      inputs.forEach(function (c) { if (c.checked) { done++; ids.push(c.id); } });
+      box.querySelector(".progress-fill").style.width = (inputs.length ? done / inputs.length * 100 : 0) + "%";
+      box.querySelector(".progress-count").textContent = done + " of " + inputs.length;
+      store.set(key, ids.join(","));
+    }
+    inputs.forEach(function (c) { c.checked = saved.indexOf(c.id) > -1; c.addEventListener("change", update); });
+    update();
+  });
+
+  // Tables: one filter group per filterable column, plus free-text search.
+  document.querySelectorAll("[data-table]").forEach(function (box) {
+    var rows = box.querySelectorAll("tbody tr");
+    var search = box.querySelector(".search");
+    var count = box.querySelector(".table-count");
+    var active = {};
+    function apply() {
+      var q = search ? search.value.trim().toLowerCase() : "";
+      var shown = 0;
+      rows.forEach(function (r) {
+        var ok = Object.keys(active).every(function (col) { return active[col] === "*" || r.dataset[col] === active[col]; });
+        if (ok && q) ok = r.textContent.toLowerCase().indexOf(q) > -1;
+        r.hidden = !ok;
+        if (ok) shown++;
+      });
+      if (count) count.textContent = "Showing " + shown + " of " + rows.length;
+    }
+    box.querySelectorAll(".filter-btn").forEach(function (b) {
+      active[b.dataset.col] = active[b.dataset.col] || "*";
+      b.addEventListener("click", function () {
+        box.querySelectorAll('.filter-btn[data-col="' + b.dataset.col + '"]').forEach(function (o) {
+          o.setAttribute("aria-pressed", o === b ? "true" : "false");
+        });
+        active[b.dataset.col] = b.dataset.val;
+        apply();
+      });
+    });
+    if (search) search.addEventListener("input", apply);
+    apply();
+  });
+
+  // Calculators: outputs are formulas over the input ids, written by the magnet's author in its YAML.
+  document.querySelectorAll("[data-calc]").forEach(function (box) {
+    var inputs = box.querySelectorAll("input[data-var]");
+    var outs = box.querySelectorAll("[data-formula]");
+    var fns = [];
+    var names = Array.prototype.map.call(inputs, function (i) { return i.dataset.var; });
+    outs.forEach(function (o) {
+      try { fns.push(new Function(names.join(","), "return (" + o.dataset.formula + ");")); }
+      catch (e) { fns.push(function () { return NaN; }); }
+    });
+    function run() {
+      var vals = Array.prototype.map.call(inputs, function (i) { return parseFloat(i.value) || 0; });
+      outs.forEach(function (o, k) {
+        var v = fns[k].apply(null, vals);
+        var d = parseInt(o.dataset.decimals || "0", 10);
+        o.textContent = isFinite(v)
+          ? (o.dataset.prefix || "") + v.toLocaleString(undefined, { maximumFractionDigits: d, minimumFractionDigits: d }) + (o.dataset.suffix || "")
+          : "–";
+      });
+    }
+    inputs.forEach(function (i) { i.addEventListener("input", run); });
+    run();
+  });
+
+  // Copy buttons on templates (copies what the reader sees, personalisation included).
+  document.querySelectorAll(".copy-btn").forEach(function (b) {
+    b.addEventListener("click", function () {
+      var text = b.parentElement.querySelector("pre").innerText;
+      var done = function () { b.textContent = "Copied"; setTimeout(function () { b.textContent = "Copy"; }, 1500); };
+      if (navigator.clipboard) navigator.clipboard.writeText(text).then(done, function () { b.textContent = "Select and copy"; });
+      else b.textContent = "Select and copy";
+    });
+  });
+})();
+</script>
+</body>
+</html>

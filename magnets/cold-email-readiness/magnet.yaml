@@ -1,0 +1,113 @@
+title: "Cold Email Readiness: the pre-send check"
+description: "A 25-point check, a reply-to-meetings calculator and first-line templates tiered by how much you know about each prospect."
+brand: {name: "MagnetKit demo"}
+nav_cta: {label: "Built with MagnetKit", url: "https://github.com/ranzeljondonero/magnetkit"}
+theme: {accent: "#3b5bdb", accent_text: "#2f4ac0", accent_light: "#91a7ff"}
+
+hero:
+  eyebrow: "For {{firm|your team}}, before the next send"
+  title: "Is this list ready to send?"
+  sub: "Most cold campaigns fail before the first email lands: the wrong people, broken merge tags, spam words hiding in company names. Check all of it in ten minutes."
+  position: "If it isn't true, checkable and readable out loud, it doesn't go out."
+  meta: "25 checks · 1 calculator · 4 first-line templates"
+
+tabs:
+  - label: Overview
+    blocks:
+      - type: features
+        heading: What this page does
+        items:
+          - {icon: check, title: "The pre-send check", body: "25 checks across the list, the data, the copy and the sending setup. Your progress saves in this browser."}
+          - {icon: chart, title: "The numbers", body: "Put in your list size and rates to see what a send will realistically turn into."}
+          - {icon: mail, title: "First lines by evidence", body: "Four templates, from a proven fact down to a safe fallback, so every row reads naturally."}
+      - type: callout
+        body: "**The one rule behind all of it:** a merge tag that's blank, stiff or wrong does more damage than no personalisation at all. Every variable needs a fallback that still reads like a person wrote it."
+
+  - label: The check
+    blocks:
+      - type: checklist
+        id: presend
+        heading: The pre-send check
+        intro: "Tick what's true for this campaign. Anything left unticked is a reason to wait a day."
+        groups:
+          - title: The list
+            items:
+              - {text: "Only people who can say yes", why: "Owners, MDs, heads of the function. Interns and coordinators drag reply rates down and complain more."}
+              - {text: "No more than 2–3 contacts per company", why: "Five people at one firm getting the same email is how you end up forwarded to IT."}
+              - {text: "No role inboxes (info@, sales@, admin@)", why: "Nobody owns them, and they're often spam traps."}
+              - {text: "Past lists suppressed", why: "Anyone emailed in the last 90 days, anyone who replied, unsubscribed or bounced, existing clients and open deals."}
+              - {text: "Off-niche companies checked, not guessed", why: "A keyword match pulls in the wrong businesses. Check the website, not the name."}
+              - {text: "Every email verified before sending", why: "Keep valid. Tag catch-alls and decide on purpose. Drop the rest."}
+          - title: The personalisation
+            items:
+              - {text: "Every variable has a fallback", why: "No row ever reads 'Hi ,' or 'around ,'."}
+              - {text: "Company names are the spoken version", why: "No Ltd, LLC or Inc. No ALL CAPS. 'Servpro', not 'SERVPRO INDUSTRIES LLC'."}
+              - {text: "Places are what a local would say", why: "'Dallas', not 'Greater Dallas Metropolitan Area'."}
+              - {text: "Spam words checked inside the variables", why: "A firm called 'Capital Cleaning' or a town called 'Gold Coast' puts a trigger word into every one of those emails."}
+              - {text: "Each value marked as researched or guessed", why: "So you know which rows can carry a specific claim and which need the softer line."}
+              - {text: "Tested on 20 rows, then 300, then the full list", why: "The problems that matter only show up at a few hundred rows: one value on 40% of rows, wrong-language leaks, grammar slips."}
+          - title: The copy
+            items:
+              - {text: "Under 80 words", why: "First line, one-line problem, one-line offer, one soft question."}
+              - {text: "Read out loud with real values filled in", why: "If it sounds like a template, it reads like one."}
+              - {text: "No currency signs", why: "Write 'a 1.2M job', not the dollar version. Currency symbols are a classic filter trigger."}
+              - {text: "No links, images or attachments in the first email", why: "Earn the click first."}
+              - {text: "The ask is small enough to say yes to without a call", why: "'Worth sending over?' beats 'Do you have 30 minutes?'"}
+              - {text: "Every claim is true or framed as a question", why: "No named company as a result unless it really is one."}
+              - {text: "Subject line is 2–4 plain lowercase words", why: "No punctuation, no variables that could come out blank."}
+          - title: The sending setup
+            items:
+              - {text: "Sending from secondary domains, not your main one", why: "Protect the domain your clients email."}
+              - {text: "SPF, DKIM and DMARC set on every sending domain", why: "Without them, inbox providers have no reason to trust you."}
+              - {text: "Inboxes warmed for at least two weeks", why: "New inboxes that blast on day one get throttled."}
+              - {text: "Daily volume per inbox kept low", why: "Spread the send across more inboxes instead of pushing each one harder."}
+              - {text: "Plain-text emails, no tracking pixel", why: "Open tracking costs deliverability and the numbers are unreliable anyway."}
+              - {text: "Replies are watched daily", why: "A positive reply that waits three days goes cold."}
+
+  - label: The numbers
+    blocks:
+      - type: calculator
+        heading: What will this send turn into?
+        intro: "Put in your own numbers. The defaults are only a starting point, not a promise."
+        inputs:
+          - {var: contacts, label: "Contacts on the list", value: 3000, step: 100}
+          - {var: bounce, label: "Bounce rate after verification (%)", value: 2, step: 0.5, hint: "Verified lists usually bounce well under 3%."}
+          - {var: reply, label: "Reply rate (%)", value: 3, step: 0.5}
+          - {var: positive, label: "Share of replies that are interested (%)", value: 30, step: 5}
+          - {var: show, label: "Share of interested replies that book and show (%)", value: 50, step: 5}
+        outputs:
+          - {label: "Emails delivered", formula: "contacts * (1 - bounce / 100)"}
+          - {label: "Replies", formula: "contacts * (1 - bounce / 100) * reply / 100"}
+          - {label: "Interested replies", formula: "contacts * (1 - bounce / 100) * reply / 100 * positive / 100"}
+          - {label: "Meetings that happen", formula: "contacts * (1 - bounce / 100) * reply / 100 * positive / 100 * show / 100", decimals: 1, note: "Move the reply rate first: it's the lever the copy and the list control."}
+
+  - label: First lines
+    blocks:
+      - type: text
+        heading: Four first lines, by how much you know
+        body: "Not every row has the same evidence behind it. Write one line per tier and let each row use the strongest one its data supports. Every tier has to read naturally on its own."
+      - type: templates
+        items:
+          - label: "Tier 1 · a proven fact"
+            text: "{{name|Dana}}, saw {{firm|your team}} just landed the hospital refit in {{area|Dallas}}, congrats."
+          - label: "Tier 2 · a known focus"
+            text: "{{name|Dana}}, {{firm|your team}} already works with clinics around {{area|Dallas}}, so this should be relevant."
+          - label: "Tier 3 · the category"
+            text: "{{name|Dana}}, a question for someone doing commercial cleaning around {{area|Dallas}}."
+          - label: "Tier 4 · the fallback"
+            text: "{{name|Dana}}, if {{firm|your team}} takes on commercial work, this is worth a minute."
+      - type: callout
+        body: "Try it: add **?firm=Brightpath&name=Maria&area=Leeds** to this page's address and the templates (and the header) fill themselves in. That's the same trick that makes a lead magnet feel made for one prospect."
+
+  - label: Questions
+    blocks:
+      - type: faq
+        items:
+          - q: "Isn't more personalisation always better?"
+            a: "Only if it's right. A wrong or stiff value tells the reader a script wrote the email. A plain fallback is better than a broken specific."
+          - q: "What should I do with catch-all emails?"
+            a: "Tag them and decide on purpose. They can't be verified either way, so send them from your most robust inboxes, or hold them back for a second wave."
+          - q: "How do I know a variable is 'researched' and not guessed?"
+            a: "Keep the evidence: the quote from their website, or the public record it came from. If you can't point to it, treat it as a guess and use the softer tier."
+
+footer: "A MagnetKit demo. The checks and templates are general guidance, not a guarantee of results."

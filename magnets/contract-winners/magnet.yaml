@@ -1,0 +1,91 @@
+title: "Who's winning federal work near you"
+description: "Every 1M+ federal contract won by a US small business in the last 90 days, by state and by trade, with how to use it in outreach."
+brand: {name: "MagnetKit demo"}
+nav_cta: {label: "Built with MagnetKit", url: "https://github.com/ranzeljondonero/magnetkit"}
+theme: {accent: "#0f766e", accent_text: "#0b5f58", accent_light: "#5eead4"}
+
+hero:
+  eyebrow: "For {{firm|suppliers and subcontractors}}"
+  title: "Who's winning federal work near you"
+  sub: "Small businesses won **$[totals.awards|comma] federal contracts of 1M or more** in the last 90 days. Each one is a company that suddenly needs people, materials, equipment and finance."
+  position: "A contract win is the clearest buying signal there is: the money is approved and the work has a start date."
+  meta: "USAspending.gov · $[window_start|date] to $[window_end|date] · refreshed by one script"
+
+tabs:
+  - label: Overview
+    blocks:
+      - type: stats
+        items:
+          - {num: "$[totals.awards|comma]", label: "contracts of 1M+ won by small businesses", note: "New awards only, last 90 days"}
+          - {num: "$[totals.total_m|billions]", label: "total value, in US dollars"}
+          - {num: "$[totals.states_with_awards]", label: "states (and DC) with at least one win"}
+          - {num: "$[totals.top_sector]", label: "the sector winning the most"}
+      - type: features
+        heading: Who this is useful for
+        items:
+          - {icon: users, title: "Subcontractors", body: "A prime that just won a build needs roofers, electricians and site crews, usually in the next few months."}
+          - {icon: list, title: "Suppliers", body: "Materials, parts, uniforms, equipment: new contracts mean new purchase orders."}
+          - {icon: chart, title: "Finance and insurance", body: "Bigger jobs need bonding, working capital and equipment finance before the first invoice is paid."}
+          - {icon: target, title: "Anyone doing outreach", body: "\"Saw a Texas roofer just landed a 1.4M job with the Army Corps\" is a first line people actually read."}
+
+  - label: By state
+    blocks:
+      - type: table
+        heading: Wins by state
+        intro: "Filter by region or search for your state. Totals are in millions of US dollars."
+        rows_from: states
+        columns:
+          - {key: state, label: State}
+          - {key: region, label: Region, filter: true}
+          - {key: awards, label: Contracts, num: true}
+          - {key: total_m, label: "Total (M)", num: true, decimals: 1}
+          - {key: top_trade, label: "Top trade"}
+          - {key: top_agency, label: "Top agency"}
+          - {key: latest, label: "Latest win"}
+        note: "Small-business recipients, contract award types A–D, new awards of 1M+ only. Banks, universities, hospitals, non-profits and government bodies are excluded."
+
+  - label: By trade
+    blocks:
+      - type: table
+        heading: Wins by trade, nationwide
+        rows_from: trades
+        columns:
+          - {key: trade, label: Trade}
+          - {key: sector, label: Sector, filter: true}
+          - {key: awards, label: Contracts, num: true}
+          - {key: total_m, label: "Total (M)", num: true, decimals: 1}
+        note: "Trades come from each award's NAICS code."
+
+  - label: Use it
+    blocks:
+      - type: steps
+        heading: Turn a contract win into a conversation
+        items:
+          - {title: "Pick your states and trades", body: "Use the tables to find where the wins in your line of work are concentrated. That's your list."}
+          - {title: "Pull the wins weekly", body: "Fresh beats big. A win from last week is a reason to reach out; one from four months ago is old news. Drop anything older than about 45 days."}
+          - {title: "Say it without naming them", body: "\"An Ohio roofer just landed a 1.4M job\" is true, checkable and doesn't make claims about a company you don't work with."}
+          - {title: "Keep a fallback", body: "Some states go quiet. Every email still needs a line that reads naturally when there's no fresh win."}
+      - type: templates
+        heading: First lines you can use
+        items:
+          - label: "When there's a win in their state"
+            text: "{{name|Dana}}, saw an Ohio roofer just landed a 1.4M job with the Army Corps. Jobs that size usually need more crew than they have."
+          - label: "The fallback"
+            text: "{{name|Dana}}, small businesses near you have been landing 1M+ federal jobs this quarter, so this might be timely."
+      - type: callout
+        body: "The open-source tool behind this data, [PublicPulse](https://github.com/ranzeljondonero/publicpulse), turns each win into a spam-safe line like these and matches it to a lead list by state."
+
+  - label: Questions
+    blocks:
+      - type: faq
+        items:
+          - q: "Where does this come from?"
+            a: "USAspending.gov, the US government's official spending database. It's public and free, and every award links back to its record."
+          - q: "Why no company names?"
+            a: "Because the point isn't to call out a winner. It's to show a pattern of work in your area. The records are public if you want to look one up."
+          - q: "How fresh is it?"
+            a: "The page shows the exact date window at the top. One script refreshes it; the plan is weekly."
+
+sources:
+  - {label: "USAspending.gov", url: "https://www.usaspending.gov/search"}
+footer: "A MagnetKit demo built from public USAspending.gov data. Figures are award amounts at the time of award, not money paid."
