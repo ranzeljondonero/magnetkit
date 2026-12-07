@@ -1,59 +1,59 @@
 {
- "built": "2026-11-30",
- "window_start": "2026-09-01",
- "window_end": "2026-11-30",
+ "built": "2026-12-07",
+ "window_start": "2026-09-08",
+ "window_end": "2026-12-07",
  "days": 90,
  "states": [
   {
    "state": "Virginia",
    "region": "South",
-   "awards": 739,
-   "total_m": 2871.1,
+   "awards": 705,
+   "total_m": 2766.9,
    "top_trade": "IT services",
    "top_agency": "Homeland Security",
-   "latest": "2026-11-25"
+   "latest": "2026-12-03"
   },
   {
    "state": "Maryland",
    "region": "South",
-   "awards": 310,
-   "total_m": 1112.8,
+   "awards": 295,
+   "total_m": 1070.5,
    "top_trade": "IT services",
    "top_agency": "Homeland Security",
-   "latest": "2026-11-25"
+   "latest": "2026-12-03"
   },
   {
    "state": "California",
    "region": "West",
-   "awards": 257,
-   "total_m": 955.9,
+   "awards": 242,
+   "total_m": 894.4,
    "top_trade": "Food production",
    "top_agency": "USDA",
-   "latest": "2026-11-25"
+   "latest": "2026-12-03"
   },
   {
    "state": "Florida",
    "region": "South",
-   "awards": 146,
-   "total_m": 526.5,
+   "awards": 142,
+   "total_m": 533.9,
    "top_trade": "Commercial building",
    "top_agency": "VA",
-   "latest": "2026-11-24"
+   "latest": "2026-12-03"
   },
   {
    "state": "Texas",
    "region": "South",
-   "awards": 119,
-   "total_m": 739.4,
+   "awards": 107,
+   "total_m": 710.3,
    "top_trade": "Health services",
    "top_agency": "VA",
-   "latest": "2026-11-20"
+   "latest": "2026-12-01"
   },
   {
    "state": "Alaska",
    "region": "West",
-   "awards": 108,
-   "total_m": 679.1,
+   "awards": 94,
+   "total_m": 594.8,
    "top_trade": "Commercial building",
    "top_agency": "Homeland Security",
    "latest": "2026-11-20"
@@ -61,62 +61,53 @@
   {
    "state": "Colorado",
    "region": "West",
-   "awards": 82,
-   "total_m": 303.9,
+   "awards": 79,
+   "total_m": 292.1,
    "top_trade": "IT services",
    "top_agency": "NASA",
-   "latest": "2026-11-18"
+   "latest": "2026-12-01"
   },
   {
    "state": "Georgia",
    "region": "South",
-   "awards": 70,
-   "total_m": 347.8,
+   "awards": 69,
+   "total_m": 347.0,
    "top_trade": "Manufacturing",
    "top_agency": "VA",
-   "latest": "2026-11-24"
+   "latest": "2026-12-01"
   },
   {
    "state": "Pennsylvania",
    "region": "Northeast",
-   "awards": 70,
-   "total_m": 242.9,
+   "awards": 67,
+   "total_m": 233.7,
    "top_trade": "Commercial building",
    "top_agency": "VA",
-   "latest": "2026-11-19"
+   "latest": "2026-11-30"
   },
   {
    "state": "New York",
    "region": "Northeast",
-   "awards": 60,
-   "total_m": 321.7,
+   "awards": 57,
+   "total_m": 326.6,
    "top_trade": "Manufacturing",
    "top_agency": "VA",
-   "latest": "2026-11-25"
-  },
-  {
-   "state": "Washington",
-   "region": "West",
-   "awards": 58,
-   "total_m": 172.8,
-   "top_trade": "Commercial building",
-   "top_agency": "Homeland Security",
-   "latest": "2026-11-24"
+   "latest": "2026-11-30"
   },
   {
    "state": "Alabama",
    "region": "South",
-   "awards": 56,
-   "total_m": 225.2,
+   "awards": 53,
+   "total_m": 202.9,
    "top_trade": "Commercial building",
    "top_agency": "Homeland Security",
-   "latest": "2026-11-20"
+   "latest": "2026-12-02"
   },
   {
    "state": "District of Columbia",
    "region": "South",
-   "awards": 53,
-   "total_m": 223.9,
+   "awards": 51,
+   "total_m": 220.4,
    "top_trade": "IT services",
    "top_agency": "Homeland Security",
    "latest": "2026-11-25"
@@ -124,170 +115,188 @@
   {
    "state": "Massachusetts",
    "region": "Northeast",
-   "awards": 51,
-   "total_m": 208.4,
+   "awards": 49,
+   "total_m": 193.2,
    "top_trade": "Commercial building",
    "top_agency": "VA",
    "latest": "2026-11-19"
+  },
+  {
+   "state": "Washington",
+   "region": "West",
+   "awards": 48,
+   "total_m": 145.5,
+   "top_trade": "Commercial building",
+   "top_agency": "Homeland Security",
+   "latest": "2026-12-02"
   },
   {
    "state": "Illinois",
    "region": "Midwest",
-   "awards": 48,
-   "total_m": 365.3,
+   "awards": 45,
+   "total_m": 295.3,
    "top_trade": "IT services",
    "top_agency": "VA",
-   "latest": "2026-11-25"
-  },
-  {
-   "state": "North Carolina",
-   "region": "South",
-   "awards": 44,
-   "total_m": 265.9,
-   "top_trade": "Manufacturing",
-   "top_agency": "VA",
-   "latest": "2026-11-19"
+   "latest": "2026-12-01"
   },
   {
    "state": "Ohio",
    "region": "Midwest",
-   "awards": 44,
-   "total_m": 161.4,
+   "awards": 45,
+   "total_m": 160.2,
    "top_trade": "Commercial building",
    "top_agency": "VA",
    "latest": "2026-11-23"
   },
   {
-   "state": "Utah",
-   "region": "West",
-   "awards": 39,
-   "total_m": 154.2,
-   "top_trade": "Commercial building",
+   "state": "North Carolina",
+   "region": "South",
+   "awards": 41,
+   "total_m": 252.2,
+   "top_trade": "Manufacturing",
    "top_agency": "VA",
-   "latest": "2026-11-23"
+   "latest": "2026-12-03"
   },
   {
    "state": "Michigan",
    "region": "Midwest",
-   "awards": 38,
-   "total_m": 198.7,
+   "awards": 36,
+   "total_m": 188.1,
    "top_trade": "Manufacturing",
    "top_agency": "VA",
    "latest": "2026-11-17"
-  },
-  {
-   "state": "Arizona",
-   "region": "West",
-   "awards": 36,
-   "total_m": 139.1,
-   "top_trade": "Manufacturing",
-   "top_agency": "VA",
-   "latest": "2026-11-16"
   },
   {
    "state": "Minnesota",
    "region": "Midwest",
    "awards": 36,
-   "total_m": 135.8,
+   "total_m": 133.4,
    "top_trade": "Food production",
    "top_agency": "USDA",
    "latest": "2026-11-23"
   },
   {
+   "state": "Utah",
+   "region": "West",
+   "awards": 35,
+   "total_m": 143.7,
+   "top_trade": "Commercial building",
+   "top_agency": "VA",
+   "latest": "2026-11-23"
+  },
+  {
+   "state": "Arizona",
+   "region": "West",
+   "awards": 34,
+   "total_m": 136.1,
+   "top_trade": "Manufacturing",
+   "top_agency": "VA",
+   "latest": "2026-11-30"
+  },
+  {
    "state": "New Jersey",
    "region": "Northeast",
-   "awards": 31,
-   "total_m": 100.7,
+   "awards": 28,
+   "total_m": 95.7,
    "top_trade": "Commercial building",
    "top_agency": "VA",
    "latest": "2026-11-24"
   },
   {
-   "state": "South Carolina",
+   "state": "Louisiana",
    "region": "South",
-   "awards": 30,
-   "total_m": 130.1,
-   "top_trade": "Manufacturing",
-   "top_agency": "VA",
-   "latest": "2026-11-24"
+   "awards": 27,
+   "total_m": 143.1,
+   "top_trade": "Food production",
+   "top_agency": "Homeland Security",
+   "latest": "2026-12-03"
   },
   {
    "state": "Wisconsin",
    "region": "Midwest",
    "awards": 27,
-   "total_m": 78.6,
+   "total_m": 75.9,
    "top_trade": "Manufacturing",
    "top_agency": "USDA",
-   "latest": "2026-11-23"
+   "latest": "2026-12-03"
   },
   {
-   "state": "Nebraska",
-   "region": "Midwest",
-   "awards": 25,
-   "total_m": 115.1,
-   "top_trade": "IT services",
-   "top_agency": "Homeland Security",
-   "latest": "2026-11-17"
-  },
-  {
-   "state": "Louisiana",
+   "state": "South Carolina",
    "region": "South",
-   "awards": 24,
-   "total_m": 137.5,
-   "top_trade": "Food production",
-   "top_agency": "Homeland Security",
-   "latest": "2026-11-27"
+   "awards": 26,
+   "total_m": 86.4,
+   "top_trade": "Manufacturing",
+   "top_agency": "VA",
+   "latest": "2026-11-24"
+  },
+  {
+   "state": "Tennessee",
+   "region": "South",
+   "awards": 25,
+   "total_m": 139.7,
+   "top_trade": "Commercial building",
+   "top_agency": "State",
+   "latest": "2026-12-02"
   },
   {
    "state": "Missouri",
    "region": "Midwest",
    "awards": 24,
-   "total_m": 79.1,
+   "total_m": 81.4,
    "top_trade": "Environmental services",
    "top_agency": "VA",
-   "latest": "2026-11-25"
+   "latest": "2026-12-02"
+  },
+  {
+   "state": "Nebraska",
+   "region": "Midwest",
+   "awards": 24,
+   "total_m": 110.9,
+   "top_trade": "IT services",
+   "top_agency": "Homeland Security",
+   "latest": "2026-11-17"
   },
   {
    "state": "Oklahoma",
    "region": "South",
    "awards": 24,
-   "total_m": 96.0,
+   "total_m": 96.2,
    "top_trade": "IT services",
    "top_agency": "HHS",
-   "latest": "2026-11-25"
-  },
-  {
-   "state": "Tennessee",
-   "region": "South",
-   "awards": 24,
-   "total_m": 130.9,
-   "top_trade": "Commercial building",
-   "top_agency": "State",
-   "latest": "2026-11-17"
+   "latest": "2026-12-01"
   },
   {
    "state": "South Dakota",
    "region": "Midwest",
-   "awards": 22,
-   "total_m": 70.3,
+   "awards": 23,
+   "total_m": 79.5,
    "top_trade": "Support services",
    "top_agency": "VA",
-   "latest": "2026-11-18"
+   "latest": "2026-12-01"
   },
   {
    "state": "Kentucky",
    "region": "South",
-   "awards": 21,
-   "total_m": 142.8,
+   "awards": 20,
+   "total_m": 131.4,
    "top_trade": "Commercial building",
    "top_agency": "VA",
+   "latest": "2026-12-01"
+  },
+  {
+   "state": "Kansas",
+   "region": "Midwest",
+   "awards": 19,
+   "total_m": 46.9,
+   "top_trade": "IT services",
+   "top_agency": "USDA",
    "latest": "2026-11-24"
   },
   {
    "state": "New Mexico",
    "region": "West",
-   "awards": 21,
-   "total_m": 75.6,
+   "awards": 19,
+   "total_m": 72.0,
    "top_trade": "IT services",
    "top_agency": "Homeland Security",
    "latest": "2026-09-30"
@@ -295,44 +304,26 @@
   {
    "state": "Oregon",
    "region": "West",
-   "awards": 21,
-   "total_m": 43.5,
+   "awards": 19,
+   "total_m": 41.0,
    "top_trade": "IT services",
    "top_agency": "USDA",
    "latest": "2026-11-23"
-  },
-  {
-   "state": "Kansas",
-   "region": "Midwest",
-   "awards": 20,
-   "total_m": 48.0,
-   "top_trade": "IT services",
-   "top_agency": "USDA",
-   "latest": "2026-11-24"
   },
   {
    "state": "New Hampshire",
    "region": "Northeast",
-   "awards": 17,
-   "total_m": 35.1,
+   "awards": 16,
+   "total_m": 33.0,
    "top_trade": "Commercial building",
    "top_agency": "VA",
-   "latest": "2026-11-16"
-  },
-  {
-   "state": "Montana",
-   "region": "West",
-   "awards": 15,
-   "total_m": 31.9,
-   "top_trade": "Transport & logistics",
-   "top_agency": "USDA",
-   "latest": "2026-11-23"
+   "latest": "2026-12-02"
   },
   {
    "state": "West Virginia",
    "region": "South",
-   "awards": 15,
-   "total_m": 69.6,
+   "awards": 14,
+   "total_m": 64.3,
    "top_trade": "Commercial building",
    "top_agency": "VA",
    "latest": "2026-11-13"
@@ -340,29 +331,11 @@
   {
    "state": "Indiana",
    "region": "Midwest",
-   "awards": 13,
-   "total_m": 36.7,
+   "awards": 12,
+   "total_m": 31.7,
    "top_trade": "Manufacturing",
    "top_agency": "VA",
    "latest": "2026-11-09"
-  },
-  {
-   "state": "Iowa",
-   "region": "Midwest",
-   "awards": 12,
-   "total_m": 37.9,
-   "top_trade": "IT services",
-   "top_agency": "HHS",
-   "latest": "2026-11-18"
-  },
-  {
-   "state": "Nevada",
-   "region": "West",
-   "awards": 12,
-   "total_m": 105.6,
-   "top_trade": "Manufacturing",
-   "top_agency": "Justice",
-   "latest": "2026-10-14"
   },
   {
    "state": "Hawaii",
@@ -383,19 +356,37 @@
    "latest": "2026-11-24"
   },
   {
-   "state": "Mississippi",
-   "region": "South",
+   "state": "Iowa",
+   "region": "Midwest",
    "awards": 11,
-   "total_m": 65.0,
-   "top_trade": "Commercial building",
-   "top_agency": "VA",
-   "latest": "2026-10-27"
+   "total_m": 36.5,
+   "top_trade": "IT services",
+   "top_agency": "HHS",
+   "latest": "2026-11-18"
+  },
+  {
+   "state": "Montana",
+   "region": "West",
+   "awards": 10,
+   "total_m": 25.4,
+   "top_trade": "Other construction",
+   "top_agency": "Interior",
+   "latest": "2026-11-23"
+  },
+  {
+   "state": "Nevada",
+   "region": "West",
+   "awards": 10,
+   "total_m": 85.6,
+   "top_trade": "Manufacturing",
+   "top_agency": "Justice",
+   "latest": "2026-10-14"
   },
   {
    "state": "North Dakota",
    "region": "Midwest",
-   "awards": 10,
-   "total_m": 30.7,
+   "awards": 9,
+   "total_m": 29.2,
    "top_trade": "Food production",
    "top_agency": "USDA",
    "latest": "2026-11-19"
@@ -403,17 +394,26 @@
   {
    "state": "Connecticut",
    "region": "Northeast",
-   "awards": 8,
-   "total_m": 15.6,
+   "awards": 7,
+   "total_m": 14.4,
    "top_trade": "IT services",
    "top_agency": "Homeland Security",
    "latest": "2026-10-21"
   },
   {
+   "state": "Mississippi",
+   "region": "South",
+   "awards": 7,
+   "total_m": 33.2,
+   "top_trade": "Commercial building",
+   "top_agency": "VA",
+   "latest": "2026-11-25"
+  },
+  {
    "state": "Wyoming",
    "region": "West",
-   "awards": 7,
-   "total_m": 22.0,
+   "awards": 6,
+   "total_m": 20.3,
    "top_trade": "Engineering",
    "top_agency": "VA",
    "latest": "2026-10-14"
@@ -421,26 +421,26 @@
   {
    "state": "Delaware",
    "region": "South",
-   "awards": 4,
-   "total_m": 11.2,
-   "top_trade": "Research",
-   "top_agency": "NASA",
-   "latest": "2026-10-13"
+   "awards": 5,
+   "total_m": 12.4,
+   "top_trade": "Transport & logistics",
+   "top_agency": "Interior",
+   "latest": "2026-12-02"
   },
   {
    "state": "Arkansas",
    "region": "South",
-   "awards": 3,
-   "total_m": 7.6,
+   "awards": 4,
+   "total_m": 9.2,
    "top_trade": "Health services",
    "top_agency": "VA",
-   "latest": "2026-11-02"
+   "latest": "2026-11-10"
   },
   {
    "state": "Maine",
    "region": "Northeast",
    "awards": 3,
-   "total_m": 11.8,
+   "total_m": 11.9,
    "top_trade": "Commercial building",
    "top_agency": "GSA",
    "latest": "2026-10-22"
@@ -468,128 +468,128 @@
   {
    "trade": "IT services",
    "sector": "Professional services",
-   "awards": 745,
-   "total_m": 3113.8
+   "awards": 703,
+   "total_m": 2971.9
   },
   {
    "trade": "Commercial building",
    "sector": "Construction",
-   "awards": 401,
-   "total_m": 2234.0
+   "awards": 363,
+   "total_m": 1979.0
   },
   {
    "trade": "Manufacturing",
    "sector": "Manufacturing",
-   "awards": 334,
-   "total_m": 1322.8
+   "awards": 321,
+   "total_m": 1260.7
   },
   {
    "trade": "Consulting",
    "sector": "Professional services",
-   "awards": 222,
-   "total_m": 672.9
+   "awards": 213,
+   "total_m": 675.8
   },
   {
    "trade": "Research",
    "sector": "Professional services",
-   "awards": 171,
-   "total_m": 406.8
+   "awards": 166,
+   "total_m": 392.3
   },
   {
    "trade": "Food production",
    "sector": "Manufacturing",
-   "awards": 147,
-   "total_m": 481.5
-  },
-  {
-   "trade": "Other",
-   "sector": "Other",
-   "awards": 131,
-   "total_m": 583.4
+   "awards": 145,
+   "total_m": 454.0
   },
   {
    "trade": "Support services",
    "sector": "Facilities",
-   "awards": 121,
-   "total_m": 715.0
+   "awards": 124,
+   "total_m": 741.9
+  },
+  {
+   "trade": "Other",
+   "sector": "Other",
+   "awards": 123,
+   "total_m": 563.6
   },
   {
    "trade": "Engineering",
    "sector": "Professional services",
-   "awards": 83,
-   "total_m": 233.0
-  },
-  {
-   "trade": "Professional services",
-   "sector": "Professional services",
-   "awards": 73,
-   "total_m": 361.7
+   "awards": 84,
+   "total_m": 239.5
   },
   {
    "trade": "Health services",
    "sector": "Health",
-   "awards": 67,
-   "total_m": 159.6
+   "awards": 71,
+   "total_m": 165.9
   },
   {
-   "trade": "Transport & logistics",
-   "sector": "Supply & logistics",
-   "awards": 64,
-   "total_m": 205.7
+   "trade": "Professional services",
+   "sector": "Professional services",
+   "awards": 68,
+   "total_m": 353.8
   },
   {
    "trade": "Facilities management",
    "sector": "Facilities",
-   "awards": 64,
-   "total_m": 285.2
+   "awards": 60,
+   "total_m": 277.7
   },
   {
    "trade": "Other construction",
    "sector": "Construction",
-   "awards": 56,
-   "total_m": 224.1
+   "awards": 51,
+   "total_m": 210.4
   },
   {
    "trade": "Shipbuilding",
    "sector": "Manufacturing",
-   "awards": 50,
-   "total_m": 161.8
+   "awards": 47,
+   "total_m": 132.5
+  },
+  {
+   "trade": "Transport & logistics",
+   "sector": "Supply & logistics",
+   "awards": 44,
+   "total_m": 163.0
   },
   {
    "trade": "Plumbing & HVAC",
    "sector": "Construction",
-   "awards": 41,
-   "total_m": 200.6
+   "awards": 35,
+   "total_m": 192.7
   },
   {
    "trade": "Utilities construction",
    "sector": "Construction",
-   "awards": 36,
-   "total_m": 201.1
+   "awards": 32,
+   "total_m": 160.7
   },
   {
    "trade": "Roads & bridges",
    "sector": "Construction",
-   "awards": 32,
-   "total_m": 126.4
+   "awards": 29,
+   "total_m": 115.2
   },
   {
    "trade": "Electrical",
    "sector": "Construction",
    "awards": 25,
-   "total_m": 98.8
+   "total_m": 105.6
   },
   {
    "trade": "Environmental services",
    "sector": "Facilities",
-   "awards": 22,
-   "total_m": 184.3
+   "awards": 24,
+   "total_m": 189.0
   },
   {
    "trade": "Roofing",
    "sector": "Construction",
-   "awards": 15,
-   "total_m": 65.6
+   "awards": 14,
+   "total_m": 61.3
   },
   {
    "trade": "Wholesale supply",
@@ -600,8 +600,8 @@
   {
    "trade": "Facilities & cleaning",
    "sector": "Facilities",
-   "awards": 9,
-   "total_m": 19.2
+   "awards": 8,
+   "total_m": 18.0
   },
   {
    "trade": "Aerospace parts",
@@ -610,27 +610,27 @@
    "total_m": 32.7
   },
   {
-   "trade": "Residential building",
-   "sector": "Construction",
-   "awards": 4,
-   "total_m": 20.1
-  },
-  {
    "trade": "Site prep & excavation",
    "sector": "Construction",
    "awards": 3,
    "total_m": 10.8
   },
   {
+   "trade": "Residential building",
+   "sector": "Construction",
+   "awards": 3,
+   "total_m": 18.8
+  },
+  {
    "trade": "Warehousing",
    "sector": "Supply & logistics",
-   "awards": 1,
-   "total_m": 1.2
+   "awards": 2,
+   "total_m": 2.6
   }
  ],
  "totals": {
-  "awards": 2936,
-  "total_m": 12163,
+  "awards": 2777,
+  "total_m": 11531,
   "states_with_awards": 51,
   "top_sector": "Professional services"
  }
